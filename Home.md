@@ -1,5 +1,6 @@
 # Workshop Add more test cases
-* UI testing with Espresso
+* Working with API from [JSONPlaceHolder](https://jsonplaceholder.typicode.com/)
+* [UI testing with Espresso](https://github.com/up1/workshop-android-testing-202307/wiki/UI-testing-with-Espresso)
   * Success case
   * Failure case
 * UI testing with Mock Server
